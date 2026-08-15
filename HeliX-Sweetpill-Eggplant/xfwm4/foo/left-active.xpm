@@ -1,0 +1,8 @@
+/* XPM */
+static char * left_active_xpm[] = {
+"6 1 4 1",
+" 	c #000000",
+".	c #FFFFFF",
+"+	c #B5B6B5",
+"@	c #4A494A",
+" .++@ "};
